@@ -1,4 +1,4 @@
-##Parts List
+## Parts List
 
 * Arduino Pro Mini (3.3V, 8MHz)
 * Adafruit MMA8451 Breakout Board
