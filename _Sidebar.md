@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Oddity1427/RemoteAlarmClock/wiki)
+### [Components](https://github.com/Oddity1427/RemoteAlarmClock/wiki/Components)
 ### [Building The Clock](https://github.com/Oddity1427/RemoteAlarmClock/wiki/Building-the-Clock)
-* [What You Need](https://github.com/Oddity1427/RemoteAlarmClock/wiki/Building-the-Clock#what-you-need)
 * [Clock Construction](https://github.com/Oddity1427/RemoteAlarmClock/wiki/Building-the-clock#Clock-construction)
 * [Arduino Code Setup](https://github.com/Oddity1427/RemoteAlarmClock/wiki/Building-the-clock#Arduino-Code-setup)
 ### [Demo](https://github.com/Oddity1427/RemoteAlarmClock/wiki/Demo)
