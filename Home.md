@@ -1,6 +1,6 @@
 Welcome to the RemoteAlarmClock wiki!
 
-![]("https://github.com/oddity1427/RemoteAlarmClock/clockpic[1].jpg")
+![The Final Product]("https://github.com/oddity1427/RemoteAlarmClock/clockpic.jpg")
 
 This is My final Project for ECE_387 Embedded Systems at Miami University.
 
