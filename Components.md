@@ -5,6 +5,7 @@
 * SparkFun BOB-12708 Real Time Clock Module 
 * 3 Digit LED Seven Segment Display Module (Or Equivalent)
 * SparkFun 3.3V - 5V logic level converter (Or Equivalent)
+* SparkFun 3.3V FTDI Programmer
 * 3.3V/5V power supply
 * (3) TI SN74HC595N Shift Registers
 * Piezoelectric buzzer
@@ -19,6 +20,7 @@
 ### SparkFun BOB-12708 Real Time Clock Module 
 ### 3 Digit LED Seven Segment Display Module (Or Equivalent)
 ### SparkFun 3.3V - 5V logic level converter (Or Equivalent)
+### SparkFun 3.3V FTDI Programmer
 ### 3.3V/5V power supply
 ### (3) TI SN74HC595N Shift Registers
 ### Piezoelectric buzzer
