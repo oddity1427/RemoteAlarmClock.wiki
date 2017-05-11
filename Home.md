@@ -1,6 +1,6 @@
 Welcome to the RemoteAlarmClock wiki!
 
-![The Final Product](RemoteAlarmClock/clockpic.JPG)
+![The Final Product]( RemoteAlarmClock/clockpic.jpg )
 
 This is My final Project for ECE_387 Embedded Systems at Miami University.
 
